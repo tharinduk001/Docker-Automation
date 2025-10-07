@@ -6,6 +6,7 @@ app.get("/", function (req, res) {
 });
 
 //listen to port 3000 by default
+// NEW COMMENT
 app.listen(process.env.PORT || 3000, function () {
   console.log("App listening on port 3000!");
 });
