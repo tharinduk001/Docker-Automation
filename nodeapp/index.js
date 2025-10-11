@@ -3,7 +3,7 @@ const express = require('express');
 var app = express();
 
 app.get("/", function (req, res) {
-  res.send('Response Welcome to Docker!!!');
+  res.send(' Welcome to Docker..! ');
 });
 
 //listen to port 3000 by default
