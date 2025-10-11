@@ -1,5 +1,5 @@
-# Use the 22-alpine3.18 version of the Node.js image as the base image
-FROM node:22-alpine3.18 
+# node.js image as the base image
+FROM node:24.6.0 
 
 # Set the working directory inside the container to /usr/src/app
 WORKDIR /usr/src/app  
