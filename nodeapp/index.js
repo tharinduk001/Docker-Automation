@@ -1,4 +1,5 @@
-var express = requir("express");
+const express = require('express');
+
 var app = express();
 
 app.get("/", function (req, res) {
@@ -10,4 +11,4 @@ app.listen(process.env.PORT || 3000, function () {
   console.log("App listening on port 3000!");
 });
 
-module.exports = app;
+module.exports = ap;
