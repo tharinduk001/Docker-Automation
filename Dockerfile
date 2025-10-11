@@ -1,4 +1,4 @@
-
+# node.js image as the base image
 FROM node:24.6.0 
 
 # Set the working directory inside the container to /usr/src/app
