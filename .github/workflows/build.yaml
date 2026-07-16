@@ -1,6 +1,8 @@
 name: Build and Push Docker image to Docker Hub
 
-on: push
+on: 
+  push:
+    branches:[ "main", "master" ]
 
 jobs:
   push_to_registry:
