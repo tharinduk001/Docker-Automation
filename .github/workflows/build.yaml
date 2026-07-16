@@ -26,5 +26,5 @@ jobs:
           context: ./
           push: true
           tags: |
-                kalharacodes/docker-automation:${{ env.SHORT_SHA }}
-                kalharacodes/docker-automation:latest
+                lahirusanjana/docker-automation:${{ env.SHORT_SHA }}
+                lahirusanjana/docker-automation:latest
